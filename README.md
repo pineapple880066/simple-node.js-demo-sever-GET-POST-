@@ -2,6 +2,9 @@
 
 一个用于学习原生 Node.js HTTP 模块的简单示例服务器，展示 GET/POST 请求处理、查询字符串解析和表单数据解析的基础用法。
 
+# 来源依然是bilibili up主 吴悠讲编程
+视频BV号  BV1Bp4y1P73Y
+
 ## 文件
 - `index.js`：示例服务器主文件，包含简单路由 `/getinfo`（GET）和 `/postinfo`（POST）。
 
